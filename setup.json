@@ -1,0 +1,24 @@
+{
+    "runnableHeartCheck": false,
+    "trustNetworkConnections": false,
+    "micros": [
+        {
+            "name": "processA",
+            "longLiveProccess": true,
+            "longLiveProccessOpts": {
+                "rebootTime": 3000,
+                "maxInstancesNumber": 3
+            },
+            "nextMicrosProccesses": []
+        },
+        {
+            "name": "processB",
+            "longLiveProccess": true,
+            "longLiveProccessOpts": {
+                "rebootTime": 3000,
+                "maxInstancesNumber": 3
+            },
+            "nextMicrosProccesses": []
+        }
+    ]
+}
